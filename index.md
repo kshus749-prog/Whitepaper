@@ -9,7 +9,7 @@
 
 *Reply counts register discussion activity and may serve as provisional indicators of user interest or support demand. They do not independently establish the frequency, severity, or technical significance of reported problems. The priorities identified in this analysis are therefore candidates for further investigation, not recommendations for resource allocation. Engineering expertise and operational evidence are required to assess their significance and determine appropriate responses.*
 
-# Section 1: Six Installation/Updating/Removal Discussions Name Five Software Entries, While Twelve Other Discussions Cover Seven Problem States#
+# Section 1: Six Installation/Updating/Removal Discussions Name Five Software Entries, While Twelve Other Discussions Cover Seven Problem States
 
 **Issue: The category sample contains 18 Manjaro forum discussions involving software applications and system processes.**
 
@@ -38,12 +38,109 @@ The category table ranks 18 Manjaro forum discussions by their number of replies
 | 18 | Sudo: timed out - how to install without rebuilding? | 9 | 254 | update; kernel; aur; gnome-shell; github | | | Installation / updating / removal |
 | 88 | Dropbox missing from package manager | 9 | 411 | | | Package Manager | Incorrect output / behaviour |
 | 23 | Tor Browser file picker crashes | 8 | 924 | | | Tor | Crashing |
+
 TAB1: Third-party software category topics ranked by replies, with named entities and problem states derived from forum titles.
 
 
+```text
+Third-Party Software Category Search Results
+│
+├── Installation / updating / removal
+│   ├── Python 3.11
+│   ├── Kwin
+│   ├── Davinci + Manjaro Linux
+│   ├── ThermalRight AIO.exe Software
+│   ├── XLibre + Manjaro
+│   └── No named entity recorded
+│
+├── Loading / startup
+│   ├── Appimage + Shotcut
+│   ├── Freecad + Appimage
+│   └── Openshot
+│
+├── Unclear / unspecified
+│   ├── Firefox Addon
+│   └── Appimage
+│
+├── Incorrect output / behaviour
+│   ├── No named entity recorded
+│   └── Package Manager
+│
+├── Crashing
+│   ├── Raise()
+│   └── Tor
+│
+├── Connectivity / communication
+│   └── Firefox Addon + VLC Media Player
+│
+├── Access / modification
+│   └── Manjaro + Zoom
+│
+└── Power / session transitions
+    └── Zombied + SIGKILL/SIGCHLD
+```
+
+DIA1: Named entities and associated problem states from the category sample, grouped by problem classification.
 
 ---
 
-> ʘ‿ʘ. ( •_•)
+# Section 2: AppImage and PCSX2 Appear in Four Loading/Startup Discussions, While Six Other Discussions Cover Four Problem States
 
-*Designing information for the stupid and the ungifted.*
+**Issue: The AppImage sample contains ten Manjaro forum discussions involving portable Linux software and related applications**
+
+**Problem: Which named applications appear in the AppImage sample's most common problem category?**
+
+**Solution:Loading/startup represents four discussions involving AppImage and PCSX2, making it the largest recorded problem category.**
+
+
+| Topic | Replies | Views | Tags | Named Entity 1 | Named Entity 2 | Problem |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| Newest AppImages added to DeLinuxCo repo | 16 | 61 | appimage | Appimage | DeLinuxCo | Unclear / unspecified |
+| Appimage will not launch, missing "libicuuc.so.76" | 15 | 110 | appimage | Appimage | | Loading / startup |
+| Pcsx2 appimage (execv error: No such file or directory) | 9 | 930 | appimage | pcsx2 appimage | | Loading / startup |
+| Automate update checks for externally downloaded software (in .tar.gz or .AppImage) | 9 | 319 | bash; script; appimage | Appimage | | Unclear / unspecified |
+| Appimage - error while loading shared libraries: libwebkit2gtk-4.0.so.37 | 8 | 9092 | appimage | Appimage | | Incorrect output / behaviour |
+| [How-To] Setting up GoldenDict dictionary | 4 | 2684 | aur; flatpak; appimage; dictionary | goldenDict | | Other |
+| Many errors with musescore | 4 | 384 | appimage | Musecore | | Incorrect output / behaviour |
+| AppImage can't find hicolor icon theme | 2 | 590 | appimage | Appimage | | Crashing |
+| How do I start appimages from the terminal (shortcut in /usr/bin)? | 2 | 4123 | xfce; appimage | Appimages | | Loading / startup |
+| Can't open appimage (memory violation or kioslave5 issues) | 1 | 607 | plasma; appimage | Appimage | | Loading / startup |
+
+TAB2: AppImage entity topics ranked by replies, with named entities and problem states
+
+# Section 3: The AppImage Logic Tree Confirms Four Loading and Startup Entries Involving AppImage and PCSX2
+
+**Issue: Both Manjaro samples classify software discussions according to their recorded problem states.**
+
+**Problem: Which named applications and problem states does the entity logic tree confirm?** 
+
+**Solution: Installation/updating/removal leads the category sample with six topics, while loading/startup leads the AppImage sample with four. The entity logic tree confirms three entries named AppImage or Appimages and one PCSX2 AppImage entry under loading/startup.**
+
+
+```text
+AppImage Entity Search Results
+│
+├── Loading / startup
+│   ├── Appimage
+│   ├── pcsx2 appimage
+│   ├── Appimages
+│   └── Appimage
+│
+├── Unclear / unspecified
+│   ├── Appimage / DeLinuxCo
+│   └── Appimage
+│
+├── Incorrect output / behaviour
+│   ├── Appimage
+│   └── Musecore
+│
+├── Crashing
+│   └── Appimage
+│
+└── Other
+    └── goldenDict
+```
+
+DIA2: Named entities and associated problem states from the AppImage sample, grouped by problem classification.
+
+
