@@ -1,2 +1,2 @@
-# Businesscard
+# white paper
 idk man 
